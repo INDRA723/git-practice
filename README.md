@@ -3,7 +3,5 @@
 hey its going to be full of fun by using github
 
 i like the way you work
-edit
-save
-keep on checking
+Im very curious about knowing how git commands will work 
 
